@@ -16,7 +16,7 @@ O preheader já está embutido no topo de cada `index.html` (texto oculto).
    - EMKT 2: https://dev-agenciaw3m.github.io/tuo-emails-mkt/EMKT%202/index.html
    - EMKT 3: https://dev-agenciaw3m.github.io/tuo-emails-mkt/EMKT%203/index.html
    - EMKT 4: https://dev-agenciaw3m.github.io/tuo-emails-mkt/EMKT%204/index.html
-2. **Link da LP:** os botões apontam para https://tuomais.com.br/lp/condicao-dezembro (2 vezes em cada arquivo: botão comum e fallback do Outlook).
+2. **Link da LP:** os botões apontam para https://lp.tuomais.com.br/condicao-dezembro (2 vezes em cada arquivo: botão comum e fallback do Outlook).
 3. **Descadastro:** o rodapé com link de descadastro e endereço é inserido pelo próprio RD Station.
 
 ## Estrutura técnica
