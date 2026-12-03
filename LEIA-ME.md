@@ -11,8 +11,11 @@ O preheader já está embutido no topo de cada `index.html` (texto oculto).
 
 ## Antes de importar no RD Station
 
-1. **Imagens:** suba os arquivos da pasta `images/` de cada e-mail no gerenciador de arquivos do RD Station (ou outro servidor público) e troque os caminhos relativos `images/...` pelas URLs absolutas (`https://...`). O RD não envia imagens com caminho relativo.
-   - `logo-tuomais.png` é igual nos 4 e-mails (basta subir uma vez).
+1. **Hospedagem (GitHub Pages):** HTMLs e imagens estão publicados em `https://dev-agenciaw3m.github.io/tuo-emails-mkt/` (repositório `dev-agenciaw3m/tuo-emails-mkt`). As imagens já usam URL absoluta. Links para importar no RD:
+   - EMKT 1: https://dev-agenciaw3m.github.io/tuo-emails-mkt/EMKT%201/index.html
+   - EMKT 2: https://dev-agenciaw3m.github.io/tuo-emails-mkt/EMKT%202/index.html
+   - EMKT 3: https://dev-agenciaw3m.github.io/tuo-emails-mkt/EMKT%203/index.html
+   - EMKT 4: https://dev-agenciaw3m.github.io/tuo-emails-mkt/EMKT%204/index.html
 2. **Link da LP:** substitua `https://LINK-DA-LP` pelo link da landing page (aparece 2 vezes em cada arquivo: no botão comum e no fallback do Outlook).
 3. **Descadastro:** o rodapé com link de descadastro e endereço é inserido pelo próprio RD Station.
 
