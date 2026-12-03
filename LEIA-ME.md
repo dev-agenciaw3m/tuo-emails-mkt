@@ -2,10 +2,10 @@
 
 | Pasta  | Assunto | Preheader | CTA |
 |--------|---------|-----------|-----|
-| EMKT 1 | Quem cuida também merece ser cuidado! | Assine agora e pague só a partir de janeiro. | Conhecer seu benefício |
-| EMKT 2 | Seu cuidado pode ser compartilhado com quem você ama | Assine agora e pague só a partir de janeiro. | Conhecer as condições |
-| EMKT 3 | Você está preparado para imprevistos? | Assine agora e pague só a partir de janeiro. | Conhecer sua proteção |
-| EMKT 4 | O cuidado que você oferece também merece chegar até você | Assine agora e pague só a partir de janeiro. | Conhecer seu benefício |
+| EMKT 1 | Sua empresa pode oferecer mais cuidado à equipe | Feche agora e pague só a partir de janeiro. | Falar com especialista |
+| EMKT 2 | Quanto maior sua equipe, menor o valor por colaborador | Feche agora e pague só a partir de janeiro. | Conhecer as condições |
+| EMKT 3 | Sua equipe está preparada para imprevistos? | Feche agora e pague só a partir de janeiro. | Conhecer a proteção |
+| EMKT 4 | Últimos dias para fechar com condição especial | Feche agora e pague só a partir de janeiro. | Solicitar proposta |
 
 O preheader já está embutido no topo de cada `index.html` (texto oculto).
 
